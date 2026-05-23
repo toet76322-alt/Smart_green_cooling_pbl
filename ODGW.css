@@ -1,0 +1,130 @@
+        main {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #1a3c2f;
+            background-color: #ffffff;
+            padding: 60px;
+            display: flex;
+            justify-content: center;
+        }
+        
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 56px;
+            margin-bottom: 55px;
+            color: #1a3c2f;
+            text-align: center;
+        }
+
+        .content-flex {
+            display: flex;
+            gap: 50px;
+            align-items: flex-start;
+        }
+
+        /* Image Column */
+        .image-col {
+            flex: 1;
+            text-align: center;
+        }
+
+        .image-col img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+        }
+
+        /* Text Column */
+        .text-col {
+            flex: 1;
+        }      
+
+/*  MOBILE RESPONSIVE VIEW */
+
+@media screen and (max-width: 768px) {
+
+    .content-flex {
+        flex-direction: column; /* stack vertically */
+    }
+
+    .image-col {
+        order: 1;
+        display: flex;
+        justify-content: center;
+    }
+
+    .image-col img {
+        width: 100%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .text-col {
+        order: 2;
+        width: 100%;
+    }
+
+    h1 {
+        text-align: center;
+    }
+
+    h2 {
+        text-align: left;
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    .benefit-item {
+        margin-bottom: 10px;
+    }
+
+    .footer-note {
+        margin-top: 15px;
+    }
+}
+
+        h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            margin-top: 30px;
+            color: #1a3c2f;
+        }
+
+        .description {
+            font-size: 19px;
+            line-height: 1.5;
+            margin-bottom: 35px;
+            color: #333;
+        }
+
+        /* Benefit List Styling */
+        .benefit-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 18px;
+            line-height: 1.4;
+        }
+
+        .icon {
+            font-size: 22px;
+            min-width: 30px;
+        }
+
+        .benefit-item strong {
+            color: #2d6a4f;
+        }
+
+        .footer-note {
+            margin-top: 40px;
+            font-size: 18px;
+            line-height: 1.5;
+            color: #444;
+            margin-bottom: 20px;
+        }
